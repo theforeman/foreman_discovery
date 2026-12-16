@@ -1,3 +1,3 @@
 module ForemanDiscovery
-  VERSION = "27.0.0"
+  VERSION = "27.0.1"
 end
